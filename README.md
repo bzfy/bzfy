@@ -1,4 +1,4 @@
-<h1 align="center">fy</h1>
+<h1 align="center">bzfy</h1>
 <p align="center">
   <strong>Machine Learning &nbsp; / &nbsp; Systems Programming &nbsp; / &nbsp; Mechanical Design</strong>
 </p>
