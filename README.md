@@ -12,8 +12,8 @@
 **Healthcare Search &nbsp;·&nbsp; Query Understanding**  
 I worked on named entity recognition (NER) for a healthcare search engine, turning free-form search queries into structured medical entities for retrieval.
 
-**Chinese Text Input &nbsp;·&nbsp; Input Method Editor (IME)**  
-I contributed to a Chinese IME, the software that turns keystrokes into Chinese characters.
+**Text Input &nbsp;·&nbsp; English &amp; Spanish**  
+I contributed to the development of an input method editor (IME) for English and Spanish.
 
 ## Selected Experiments
 
